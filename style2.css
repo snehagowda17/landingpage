@@ -1,0 +1,158 @@
+    style
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #243763, #4a90e2);
+      color: white;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 30px;
+    }
+
+    .hero input {
+      padding: 12px 20px;
+      border-radius: 5px;
+      border: none;
+      margin-right: 10px;
+      font-size: 16px;
+    }
+
+    .hero button {
+      background: #ff9800;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      background: #e68900;
+    }
+
+    .personal-msg {
+      margin-top: 20px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #ffd700;
+    }
+
+    .features {
+      background: white;
+      color: #333;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: #243763;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #f4f4f9;
+      width: 280px;
+      margin: 15px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .card h3 {
+      color: #ff9800;
+      margin-bottom: 10px;
+    }
+
+    .chat {
+      background: #1e2b47;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .chat h2 {
+      margin-bottom: 20px;
+    }
+
+    .chat-box {
+      max-width: 500px;
+      margin: auto;
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      color: #333;
+      text-align: left;
+    }
+
+    .chat-msg {
+      background: #e4e6eb;
+      padding: 10px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+
+    .chat-reply {
+      background: #d1e7ff;
+      padding: 10px;
+      border-radius: 10px;
+      margin: 10px 0;
+      text-align: right;
+    }
+
+    footer {
+      background: #243763;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
